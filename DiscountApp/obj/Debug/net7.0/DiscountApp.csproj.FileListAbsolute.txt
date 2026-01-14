@@ -1,0 +1,15 @@
+/Users/AnnaJo/RiderProjects/DiscountApp/DiscountApp/bin/Debug/net7.0/DiscountApp
+/Users/AnnaJo/RiderProjects/DiscountApp/DiscountApp/bin/Debug/net7.0/DiscountApp.deps.json
+/Users/AnnaJo/RiderProjects/DiscountApp/DiscountApp/bin/Debug/net7.0/DiscountApp.runtimeconfig.json
+/Users/AnnaJo/RiderProjects/DiscountApp/DiscountApp/bin/Debug/net7.0/DiscountApp.dll
+/Users/AnnaJo/RiderProjects/DiscountApp/DiscountApp/bin/Debug/net7.0/DiscountApp.pdb
+/Users/AnnaJo/RiderProjects/DiscountApp/DiscountApp/obj/Debug/net7.0/DiscountApp.csproj.AssemblyReference.cache
+/Users/AnnaJo/RiderProjects/DiscountApp/DiscountApp/obj/Debug/net7.0/DiscountApp.GeneratedMSBuildEditorConfig.editorconfig
+/Users/AnnaJo/RiderProjects/DiscountApp/DiscountApp/obj/Debug/net7.0/DiscountApp.AssemblyInfoInputs.cache
+/Users/AnnaJo/RiderProjects/DiscountApp/DiscountApp/obj/Debug/net7.0/DiscountApp.AssemblyInfo.cs
+/Users/AnnaJo/RiderProjects/DiscountApp/DiscountApp/obj/Debug/net7.0/DiscountApp.csproj.CoreCompileInputs.cache
+/Users/AnnaJo/RiderProjects/DiscountApp/DiscountApp/obj/Debug/net7.0/DiscountApp.dll
+/Users/AnnaJo/RiderProjects/DiscountApp/DiscountApp/obj/Debug/net7.0/refint/DiscountApp.dll
+/Users/AnnaJo/RiderProjects/DiscountApp/DiscountApp/obj/Debug/net7.0/DiscountApp.pdb
+/Users/AnnaJo/RiderProjects/DiscountApp/DiscountApp/obj/Debug/net7.0/DiscountApp.genruntimeconfig.cache
+/Users/AnnaJo/RiderProjects/DiscountApp/DiscountApp/obj/Debug/net7.0/ref/DiscountApp.dll
